@@ -1,0 +1,12 @@
+title: "Crypto Matched betting site"
+description: >
+  This was probably the most niche project I've undertaken. Client wanted a place where the odds for bets would be calculated
+  in such a way that his profits would be maximised and losses minimised. The maths is simple but the feat of aggregating and filtering through 
+  thousands of betting events multiple sites was the most difficult task. 
+  I had to implement my own bets matching engine to sift through 1000s of bets at once and
+  present him with the bets that had the best matched odds. 
+status: "finished" # one of: ongoing | abandoned | finished
+startedAt: "2024-10-01" # ISO dates are easiest
+thumbnail: "betting.avif" # path inside repo OR full URL
+noRepo: true
+
